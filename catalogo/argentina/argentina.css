@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2 family=Cabin&family=Open+Sans:ital,wght@0,300;0,700;1,300&display=swap');
+@import url(../../css/menu-marketer.css);
+@import url(../../css/slider.css);
+/*----- Generales -----*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Cabin', sans-serif;
+    font-family: 'Open Sans', sans-serif;
+    background: url(../../img/fondo-marketer.png);
+    background-size: 100vw 100vh;
+    background-attachment: fixed;
+}
+.contenedor {
+    width: 90%;
+    margin: auto;
+}
+section {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+/*--- Main ---*/
+.header {
+    padding: 20px 5px;
+}
+.header .contenedor {
+    text-align: center;
+    justify-content: center;
+}
+.header .contenedor img {
+    width: 70%;
+}
+
+/*--- logotipo ---*/
+.logo {
+    text-align: center;
+}
+.logo .contenedor {
+    background: #fff;
+}
+.logo .contenedor img {
+    width: 300px;
+    text-align: center;
+}
+
+
+/*--- Botones ---*/
+.botones {
+    padding: 0px 0px 50px 0px;
+}
+.botones .contenedor .boton {
+    padding: 20px 0px;
+    margin: 5px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 15px;
+    border-bottom: 5px solid #fff;
+}
+.botones .contenedor .boton a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 18pt;
+}
+
+.botones .contenedor .boton:hover {
+    background: #333;
+}
+.muestra .contenedor iframe {
+    width: 100%;
+    height: 180px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*----- Pie de página / Footer -----*/
+.footer {
+    background: #fff;
+    padding: 50px 10px;
+    color: #222;
+    text-decoration: none;
+} .footer .contenedor .espacio {
+    align-content: center;
+    text-align: center;
+}
+.footer .contenedor .espacio img {
+    width: 200px;
+}
+.footer  .final {
+    text-align: center;
+}
+.footer  .final p {
+    font-size: 12px;
+}
+
+
+/*----- Estilos de 1024px en escritorio -----*/
+@media (min-width:768px) {
+    .contenedor {
+        width: 90%;
+    }
+    .header .contenedor img {
+        width: 30%;
+    }
+    .muestra .contenedor iframe {
+        width: 100%;
+        height: 720px;
+        
+    }
+    .botones .contenedor {
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .botones .contenedor .boton {
+        width: 32%;
+    }
+}
+

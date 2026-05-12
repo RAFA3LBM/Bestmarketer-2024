@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2 family=Cabin&family=Open+Sans:ital,wght@0,300;0,700;1,300&display=swap');
+@import url(menu-marketer.css);
+@import url(slider.css);
+/*----- Generales -----*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Cabin', sans-serif;
+    font-family: 'Open Sans', sans-serif;
+    background: url(../img/fondo-marketer.png);
+    background-size: 100vw 100vh;
+    background-attachment: fixed;
+}
+.contenedor {
+    width: 90%;
+    margin: auto;
+}
+section {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+/*----------------- Main -----------------*/
+.contador {
+    background: #fff;
+    padding: 5px 0px;
+}
+.contador .contenedor {
+    display: flex;
+    flex-wrap: wrap;
+}
+.contador .contenedor img {
+    margin: 0px 5px;
+}
+
+.logot {
+    padding: 50px 0px;
+    background: url(../img/fondo-imagen.jpg);
+    background-size: 100vw 100vh;
+    background-position: center center;
+    background-size: cover;
+}
+.coloca {
+    margin: 20px 0px;
+}
+.coloca .contenedor {
+    text-align: center;
+}
+.coloca .contenedor a {
+    text-decoration: none;
+    color: #222;
+    padding: 10px;
+    background: #fff;
+    border-radius: 10px;
+    font-size: 12pt;
+}
+.coloca .contenedor a:hover{
+    background: #222;
+    color: #fff;
+}
+
+
+.catalogo .contenedor .empresa .imagen img {
+    border-radius: 10px;
+}
+.catalogo .contenedor .empresa .texto {
+    text-align: center;
+    padding: 20px;
+    color: #fff;
+}
+
+.catalogo .contenedor .empresa:hover {
+    background: #fff;
+    color: #000;
+    border-radius: 10px;
+}
+
+
+/*----- Pie de página / Footer -----*/
+.footer {
+    background: #fff;
+    padding: 50px 10px;
+    color: #222;
+    text-decoration: none;
+} .footer .contenedor .espacio {
+    align-content: center;
+    text-align: center;
+}
+.footer .contenedor .espacio img {
+    width: 200px;
+}
+.footer  .final {
+    text-align: center;
+}
+.footer  .final p {
+    font-size: 12px;
+}
+
+
+/*----- Estilos de 1024px en escritorio -----*/
+@media (min-width:768px) {
+    .contenedor {
+        width: 90%;
+    }
+    .logot {
+        background: #000;
+        padding: 100px;
+        background: url(../img/fondo-imagen.jpg);
+        background-size: 100vw 100vh;
+        background-attachment: fixed;
+    }
+    .logot .contenedor {
+        justify-content: center;
+        text-align: center;
+    }
+    .logot .contenedor img {
+        width: 50%;
+    }
+    .logot .contenedor .presentado img {
+        width: 20%;
+        margin: 0 0;
+    }
+    .catalogo .contenedor {
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .catalogo .contenedor .empresa {
+        width: 23%;
+        margin: 10px;
+        color: #fff;
+    }
+    .catalogo .contenedor .empresa .texto:hover {
+        color: #000;
+    }
+    
+    
+}
+

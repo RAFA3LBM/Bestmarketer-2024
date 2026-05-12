@@ -1,0 +1,59 @@
+.ads .contenedor .slider {
+    width: 100%;
+    overflow: hidden;
+}
+
+.ads .contenedor .slider ul {
+    display: flex;
+    padding: 0;
+    width: 1300%;
+    animation: cambio 260s infinite;
+    animation-timing-function: step-start;
+}
+
+.ads .contenedor .slider li {
+    width: 100%;
+    list-style: none;
+}
+
+.ads .contenedor .slider img {
+    width: 100%;
+}
+
+@keyframes cambio {
+    0% { margin-left: 0; }
+    8.3% { margin-left: 0; }
+    
+    8.4% { margin-left: -100%; }
+    16.6% { margin-left: -100%; }
+    
+    16.7% { margin-left: -200%; }
+    24.7% { margin-left: -200%; }
+    
+    24.8% { margin-left: -300%; }
+    33.2% { margin-left: -300%; }
+    
+    33.3% { margin-left: -400%; }
+    41.5% { margin-left: -400%; }
+    
+    41.6% { margin-left: -500%; }
+    49.8% { margin-left: -500%; }
+    
+    49.9% { margin-left: -600%; }
+    58.1% { margin-left: -600%; }
+    
+    58.2% { margin-left: -700%; }
+    66.4% { margin-left: -700%; }
+    
+    66.5% { margin-left: -800%; }
+    74.7% { margin-left: -800%; }
+    
+    74.8% { margin-left: -900%; }
+    83% { margin-left: -900%; }
+    
+    83.140% { margin-left: -1000%; }
+    91.3% { margin-left: -1000%; }
+    
+    91.4% { margin-left: -1100%; }
+    100% { margin-left: -1100%; }
+}
